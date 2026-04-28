@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: dark;
+}
+
+.dark body {
+  background-color: rgb(10 10 10);
+  color: rgb(244 244 245);
+}
+
+html:not(.dark) body {
+  background-color: rgb(255 255 255);
+  color: rgb(10 10 10);
+}
+
+html:not(.dark) #progress-bar {
+  background-color: rgb(10 10 10);
+}
+
+html:not(.dark) #days-elapsed,
+html:not(.dark) #days-remaining {
+  color: rgb(63 63 70);
+}
+
+html:not(.dark) .bg-neutral-800 {
+  background-color: rgb(228 228 231);
+}
+
+html:not(.dark) .text-neutral-500 {
+  color: rgb(113 113 122);
+}
+
+html:not(.dark) .text-neutral-600 {
+  color: rgb(82 82 91);
+}
+
+html:not(.dark) .text-neutral-400 {
+  color: rgb(113 113 122);
+}
+
+html:not(.dark) #theme-toggle:hover {
+  background-color: rgb(228 228 231);
+  color: rgb(10 10 10);
+}
